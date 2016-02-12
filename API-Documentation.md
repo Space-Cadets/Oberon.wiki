@@ -1,6 +1,9 @@
 ##Search Endpoints
-###/instructors/f/:search_string
-###/courses/f/:search_string
+###POST /auth
+###POST /signup
 
-###/instructor/:instructor_name
-###/course/:course_name
+###GET /instructors/f/:search_string
+###GET /courses/f/:search_string
+
+###GET /instructor/:instructor_name
+###GET /course/:course_name
