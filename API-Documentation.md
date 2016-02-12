@@ -159,5 +159,242 @@ Returns:
 ```
 ###GET /courses/f/:search_string
 
+Sample request:
+GET /courses/f/algorithms
+
+```
+{
+  "data": [
+    {
+      "attributes": [],
+      "course_name": "Algorithms & Data Struc I",
+      "department": "CSC",
+      "level": "1051",
+      "match": 90
+    },
+    {
+      "attributes": [],
+      "course_name": "Algorithms & Data Struc II",
+      "department": "CSC",
+      "level": "1052",
+      "match": 90
+    },
+    {
+      "attributes": [],
+      "course_name": "Analysis of Algorithms",
+      "department": "CSC",
+      "level": "1700",
+      "match": 90
+    }
+  ],
+  "status": "success"
+}
+```
+
 ###GET /instructor/:instructor_name
+
+Takes the name (exact) of a single instructor, and returns their info
+Sample Request:
+
+GET /instructor/Anany Levitin
+
+Returns:
+```
+{
+  "data": {
+    "courses": [
+      {
+        "attributes": [],
+        "course_name": "Design and Ana of Algs",
+        "department": "CSC",
+        "level": "8301"
+      },
+      {
+        "attributes": [],
+        "course_name": "Analysis of Algorithms",
+        "department": "CSC",
+        "level": "1700"
+      }
+    ],
+    "departments": [
+      {
+        "code": "CSC",
+        "name": "Computer Science"
+      }
+    ],
+    "name": "Anany Levitin",
+    "rating": 4.4,
+    "reviews": [
+      {
+        "class_rating": 5,
+        "course": "Analysis of Algorithms",
+        "date_created": "2016-02-07T17:08:50.278150",
+        "inst_rating": 5,
+        "instructor_name": "Anany Levitin",
+        "section_crn": 32978,
+        "student": "test1@villanova.edu",
+        "subject": "CSC",
+        "subject_level": "1700",
+        "text": "This class is awesome you should definitely take it"
+      },
+      {
+        "class_rating": 5,
+        "course": "Analysis of Algorithms",
+        "date_created": "2016-02-07T17:08:50.289646",
+        "inst_rating": 5,
+        "instructor_name": "Anany Levitin",
+        "section_crn": 32978,
+        "student": "test@villanova.edu",
+        "subject": "CSC",
+        "subject_level": "1700",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "class_rating": 5,
+        "course": "Analysis of Algorithms",
+        "date_created": "2016-02-07T17:08:50.294603",
+        "inst_rating": 5,
+        "instructor_name": "Anany Levitin",
+        "section_crn": 32978,
+        "student": "test2@villanova.edu",
+        "subject": "CSC",
+        "subject_level": "1700",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "class_rating": 5,
+        "course": "Analysis of Algorithms",
+        "date_created": "2016-02-07T17:08:50.300512",
+        "inst_rating": 5,
+        "instructor_name": "Anany Levitin",
+        "section_crn": 32978,
+        "student": "test3@villanova.edu",
+        "subject": "CSC",
+        "subject_level": "1700",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "class_rating": 5,
+        "course": "Analysis of Algorithms",
+        "date_created": "2016-02-07T17:08:50.306325",
+        "inst_rating": 2,
+        "instructor_name": "Anany Levitin",
+        "section_crn": 32978,
+        "student": "test@villanova.edu",
+        "subject": "CSC",
+        "subject_level": "1700",
+        "text": "Lorem Ipsum"
+      }
+    ],
+    "traits": []
+  },
+  "status": "success"
+}
+```
+
 ###GET /course/:course_name
+Takes a a single name of a course and returns its info
+Sample Request:
+GET /courses/Analysis of Algorithms
+
+Returns:
+```
+{
+  "data": {
+    "instructors": [
+      {
+        "courses": [
+          {
+            "attributes": [],
+            "course_name": "Design and Ana of Algs",
+            "department": "CSC",
+            "level": "8301"
+          },
+          {
+            "attributes": [],
+            "course_name": "Analysis of Algorithms",
+            "department": "CSC",
+            "level": "1700"
+          }
+        ],
+        "departments": [
+          {
+            "code": "CSC",
+            "name": "Computer Science"
+          }
+        ],
+        "name": "Anany Levitin",
+        "rating": 4.4,
+        "traits": []
+      }
+    ],
+    "name": "Analysis of Algorithms",
+    "reviews": [
+      {
+        "class_rating": 5,
+        "course": "Analysis of Algorithms",
+        "date_created": "2016-02-07T17:08:50.278150",
+        "inst_rating": 5,
+        "instructor_name": "Anany Levitin",
+        "section_crn": 32978,
+        "student": "test1@villanova.edu",
+        "subject": "CSC",
+        "subject_level": "1700",
+        "text": "This class is awesome you should definitely take it"
+      },
+      {
+        "class_rating": 5,
+        "course": "Analysis of Algorithms",
+        "date_created": "2016-02-07T17:08:50.289646",
+        "inst_rating": 5,
+        "instructor_name": "Anany Levitin",
+        "section_crn": 32978,
+        "student": "test@villanova.edu",
+        "subject": "CSC",
+        "subject_level": "1700",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "class_rating": 5,
+        "course": "Analysis of Algorithms",
+        "date_created": "2016-02-07T17:08:50.294603",
+        "inst_rating": 5,
+        "instructor_name": "Anany Levitin",
+        "section_crn": 32978,
+        "student": "test2@villanova.edu",
+        "subject": "CSC",
+        "subject_level": "1700",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "class_rating": 5,
+        "course": "Analysis of Algorithms",
+        "date_created": "2016-02-07T17:08:50.300512",
+        "inst_rating": 5,
+        "instructor_name": "Anany Levitin",
+        "section_crn": 32978,
+        "student": "test3@villanova.edu",
+        "subject": "CSC",
+        "subject_level": "1700",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "class_rating": 5,
+        "course": "Analysis of Algorithms",
+        "date_created": "2016-02-07T17:08:50.306325",
+        "inst_rating": 2,
+        "instructor_name": "Anany Levitin",
+        "section_crn": 32978,
+        "student": "test@villanova.edu",
+        "subject": "CSC",
+        "subject_level": "1700",
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      }
+    ],
+    "subject": "CSC",
+    "subject_level": "1700",
+    "traits": []
+  },
+  "status": "success"
+}
+```
