@@ -399,6 +399,30 @@ Returns:
 }
 ```
 
+### POST /reviews
+Takes an object with relevant review data and returns a review
+
+POST /reviews
+```
+{
+    'student': 'test1@villanova.edu',
+    'course': 'Analysis of Algorithms',
+    'section': 32978,
+    'traits': [2, 7, 9, 10]
+    'classRating': 5,
+    'instRating': 5,
+    'reviewBody': "This class is awesome you should definitely take it",
+}
+```
+
+Response:
+```
+{
+    'status': 'success',
+    'message': 'Review Successfully Added'
+}
+```
+
 ### GET /reviews/student/:student_email
 Takes a single student email and returns a list of the reviews they have written
 Sample request:
