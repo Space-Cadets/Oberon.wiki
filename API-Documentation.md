@@ -19,6 +19,25 @@ Returns:
 
 
 ###POST /signup
+Creates a user in the database
+
+Takes:
+```
+{
+  'firstName': 'firstname',
+  'lastname': 'lastname',
+  'email': 'test@villanova.edu',
+  'password': 'testpass'
+}
+```
+
+Returns:
+```
+{
+  'status': 'success',
+  'message': 'User successfully created'
+}
+```
 
 ###GET /instructors/f/:search_string
 ###GET /courses/f/:search_string
