@@ -13,7 +13,7 @@ Takes:
 Returns:
 ```
 {
-  'access_token': 'sdfgbhnjm'
+  'access_token': 'jwttokenhere'
 }
 ```
 
