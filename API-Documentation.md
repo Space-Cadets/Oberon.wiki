@@ -1,3 +1,3 @@
 ##Search Endpoints
-###/instructors/f/<instructor>
-###/courses/f/<course_name>
+###/instructors/f/\<instructor\>
+###/courses/f/\<course_name\>
