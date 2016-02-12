@@ -1,6 +1,6 @@
-Welcome to the Oberon wiki!
+#Welcome to the Oberon wiki!
 
 
-#Installation Instructions
+##Installation Instructions
 
-#API Endpoints
+##API Endpoints
