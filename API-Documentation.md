@@ -398,3 +398,29 @@ Returns:
   "status": "success"
 }
 ```
+
+### GET /reviews/student/:student_email
+Takes a single student email and returns a list of the reviews they have written
+Sample request:
+
+GET /reviews/student/test1@villanova.edu
+
+Returns:
+```
+{
+  "reviews": [
+    {
+      "class_rating": 5,
+      "course": "Analysis of Algorithms",
+      "date_created": "2016-02-07T17:08:50.278150",
+      "inst_rating": 5,
+      "instructor_name": "Anany Levitin",
+      "section_crn": 32978,
+      "student": "test1@villanova.edu",
+      "subject": "CSC",
+      "subject_level": "1700",
+      "text": "This class is awesome you should definitely take it"
+    }
+  ]
+}
+```
