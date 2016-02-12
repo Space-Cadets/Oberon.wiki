@@ -2,10 +2,18 @@
 ###POST /auth
 Authenticates a user based on email and password
 
+Takes:
 ```
 {
   'username': 'testuser@villanova.edu',
   'password': 'testpass'
+}
+```
+
+Returns:
+```
+{
+  'access_token': 'sdfgbhnjm'
 }
 ```
 
