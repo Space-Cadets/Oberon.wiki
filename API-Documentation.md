@@ -336,10 +336,10 @@ POST /reviews
     "course": "Analysis of Algorithms", 
     "reviewBody": "This is a test review body.", 
     "traits": [0, 1, 2, 3, 4, 5], 
-    "classRating": "5", "student": 
-    "signupsuccess@villanova.edu", 
+    "classRating": 5, 
+    "student": "signupsuccess@villanova.edu", 
     "instructor": "Anany Levitin", 
-    "instRating": "5"
+    "instRating": 5
 }
 ```
 
